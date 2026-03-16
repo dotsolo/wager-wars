@@ -5,3 +5,6 @@
 local-node-data/
 local-keystore/
 local-store.sqlite3
+
+# Local Netlify folder
+.netlify
